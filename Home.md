@@ -1,4 +1,7 @@
-# Eureka
+#** Eureka**
+
+***
+
 ###Person of Group NO.3
 JooHyungJin(hjjooace@naver.com)
 
@@ -6,12 +9,16 @@ Chung Jee Woong(jjw920418@gmail.com)
 
 Jang Jaena(jaena96@naver.com)
 
+***
 
-### Goal
+
+## **Goal**
 
 1. We want to have a Exact Memory of World History and Korean History
 
 2. It can memorize easily and have fun through the game
+
+***
 
 ### Motivation
 1. There are many difficult problems to understand the history and memorization.
@@ -19,4 +26,31 @@ Jang Jaena(jaena96@naver.com)
 2. We found a fun and easy way to memorize the history.
 
 3. We found a way to study with friends.
+
+
+***
+
+### Contents
+> Single Mode
+-Flashing study
+-Mock test
+> Game Mode
+-Waiting Room
+-Battle Room(Flashing study, Test)
+-Go to Ranking Database
+
+
+***
+
+### Roles
+
+ChungJeeWoong
+(Design presentation, Make the data, Coding function(Single Mode))
+
+JooHyungJin
+(Design presentation, Coding function(Game Mode),Design(GUI))
+
+Jang Jaena
+(Presentation, Coding function(Ranking Database), Design(GUI))
+
 
