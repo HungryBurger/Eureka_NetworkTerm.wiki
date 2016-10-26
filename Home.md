@@ -1,4 +1,4 @@
-#** Eureka**
+#**Eureka**
 
 ***
 
@@ -32,12 +32,19 @@ Jang Jaena(jaena96@naver.com)
 
 ### Contents
 > Single Mode
+
 -Flashing study
+
 -Mock test
+
 > Game Mode
+
 -Waiting Room
+
 -Battle Room(Flashing study, Test)
+
 -Go to Ranking Database
+
 
 
 ***
