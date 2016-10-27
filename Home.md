@@ -62,6 +62,18 @@ Jang Jaena(jaena96@naver.com)
 
 ***
 
+## Key Feature
+
+
+
+***
+
+## Required technology
+  * Use a socket programming(Link to each other client)
+  * Use a Multithread(To allow multiple actions)
+
+***
+
 ## Roles of each members
 
 Chung JeeWoong
