@@ -109,7 +109,7 @@ Jang Jaena
 
 •11/8~10 :  Combination for each functions
 
-•11/14~20 : Detail Modify each functions and make the Graphic
+•11/11~20 : Detail Modify each functions and make the Graphic
 
 •11/21~30 : Modify all of design and functions
 
