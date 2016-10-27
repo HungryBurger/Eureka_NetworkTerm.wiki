@@ -62,9 +62,6 @@ _Mock Test room_
 
 * If it is okay, then upload to database of server
 
-
-
-
 ***
 
 ### Roles of each members
@@ -77,6 +74,9 @@ Joo HyungJin
 
 Jang Jaena
 (Presentation, Coding function(Ranking Database), Design(GUI))
+
+
+***
 
 
 ### Time Line
