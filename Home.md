@@ -29,20 +29,20 @@ Jang Jaena(jaena96@naver.com)
 ***
 
 ### Contents
-> Single Mode
+1. Single Mode
 
-_Flashing room_
+> _Flashing room_
 
 * In Single Mode, we can study by flashing  
 
-_Mock Test room_
+> _Mock Test room_
 
 * Score will be stored in database of server
 
 
-> Game Mode
+2. Game Mode
 
-1. _Battle room_
+>   _Battle room_
 
 * Matching Randomly divided class
 
@@ -50,11 +50,11 @@ _Mock Test room_
 
 * Winner receives a score, Loser lose a score
 
-2. _Ranking_
+> _Ranking_
 
 * We can watch the Ranking of the highest 5 rankers
 
-3. _Give a Quiz to other user_
+> _Give a Quiz to other user_
 
 * User make their own quiz
 
