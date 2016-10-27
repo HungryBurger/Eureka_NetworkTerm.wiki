@@ -4,7 +4,7 @@
 
 ### Group NO.3
 
-****Member Information
+**Member Information**
 
 JooHyungJin(hjjooace@naver.com)
 
