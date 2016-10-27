@@ -65,12 +65,12 @@ Jang Jaena(jaena96@naver.com)
 ## Key Feature
 **1. Flashing**
 
-  * Flash feature that allows improving the user memory.
-
+  * Flash feature that help to improve the user's memory.
 
 **2. Battle Mode**
 
   * The user will feel the fun to study for raising the class.
+    (This gives promotes the study)
 
 ***
 
