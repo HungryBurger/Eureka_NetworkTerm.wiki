@@ -2,7 +2,7 @@
 
 ***
 
-### Group NO.3
+## Group NO.3
 
 **Member Information**
 
@@ -21,50 +21,48 @@ Jang Jaena(jaena96@naver.com)
 
 ***
 
-### Motivation
+## Motivation
 
 **We don't know our history**
 
-
 ***
 
-### Contents
+## Contents
 1. Single Mode
 
-> _Flashing room_
+ > _Flashing room_
 
-* In Single Mode, we can study by flashing  
+   * In Single Mode, we can study by flashing  
 
-> _Mock Test room_
+ > _Mock Test room_
 
-* Score will be stored in database of server
+   * Score will be stored in database of server
 
 
 2. Game Mode
+ >_Battle room_
 
->   _Battle room_
+  * Matching Randomly divided class
 
-* Matching Randomly divided class
+  * Shows the same data take the exam two people
 
-* Shows the same data take the exam two people
+  * Winner receives a score, Loser lose a score
 
-* Winner receives a score, Loser lose a score
+ > _Ranking_
 
-> _Ranking_
+  * We can watch the Ranking of the highest 5 rankers
 
-* We can watch the Ranking of the highest 5 rankers
+ > _Give a Quiz to other user_
 
-> _Give a Quiz to other user_
+  * User make their own quiz
 
-* User make their own quiz
+  * Admin check problems
 
-* Admin check problems
-
-* If it is okay, then upload to database of server
+  * If it is okay, then upload to database of server
 
 ***
 
-### Roles of each members
+## Roles of each members
 
 Chung JeeWoong
 (Design presentation, Make the data, Coding function(Single Mode))
@@ -79,7 +77,7 @@ Jang Jaena
 ***
 
 
-### Time Line
+## Time Line
 
 •10/25~27 : Meeting to come up with ideas and make a wiki page
 
