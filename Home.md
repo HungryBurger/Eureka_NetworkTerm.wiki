@@ -17,23 +17,13 @@ Jang Jaena(jaena96@naver.com)
 
 ## **Main Goal**
 
-1. We want to have a Exact Memory of World History and Korean History
-
-2. It can memorize easily and have fun through the game
+**Study Korean history easy, fun and effective**
 
 ***
 
 ### Motivation
-1. There are many difficult problems to understand the history and memorization.
 
-2. We found a fun and easy way to memorize the history.
-
-3. We found a way to study with friends.
-
-### Advantages
-
-1. 
-
+**We don't know our history**
 
 
 ***
@@ -41,17 +31,37 @@ Jang Jaena(jaena96@naver.com)
 ### Contents
 > Single Mode
 
--Flashing study
+_Flashing room_
 
--Mock test
+* In Single Mode, we can study by flashing  
+
+_Mock Test room_
+
+* Score will be stored in database of server
+
 
 > Game Mode
 
--Waiting Room
+1. _Battle room_
 
--Battle Room(Flashing study, Test)
+* Matching Randomly divided class
 
--Go to Ranking Database
+* Shows the same data take the exam two people
+
+* Winner receives a score, Loser lose a score
+
+2. _Ranking_
+
+* We can watch the Ranking of the highest 5 rankers
+
+3. _Give a Quiz to other user_
+
+* User make their own quiz
+
+* Admin check problems
+
+* If it is okay, then upload to database of server
+
 
 
 
@@ -59,13 +69,32 @@ Jang Jaena(jaena96@naver.com)
 
 ### Roles of each members
 
-ChungJeeWoong
+Chung JeeWoong
 (Design presentation, Make the data, Coding function(Single Mode))
 
-JooHyungJin
+Joo HyungJin
 (Design presentation, Coding function(Game Mode),Design(GUI))
 
 Jang Jaena
 (Presentation, Coding function(Ranking Database), Design(GUI))
 
 
+### Time Line
+
+•10/25~27 : Meeting to come up with ideas and make a wiki page
+
+•10/28 : 3 min presentation
+
+•10/31~11/3 : Proposal meeting with TA
+
+•11/4 : Resubmit Project Proposal
+
+•11/5~7 : Make a base for function
+
+•11/8~10 :  Combination for each functions
+
+•11/14~20 : Detail Modify each functions and make the Graphic
+
+•11/21~30 : Modify all of design and functions
+
+•12/1~8 : Debugging and Make a Final presentation
