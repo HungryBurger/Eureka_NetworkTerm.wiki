@@ -35,15 +35,23 @@ Jang Jaena(jaena96@naver.com)
 
    * In Single Mode, we can memorize historical knowledge by flashing  
 
+
  > _Mock Test room_
 
    * You can test what you studied to solve simple 20 questions.
 
+   * You should answer the question within 20 seconds.
+
+   * It is a practice for exam.
+
+
  >_Exam_
 
-  * Shows the same data take the exam random two people
+  * Shows the same questions that we solve in Mock test room.
+  
+  * It is a real exam that has same rules in mock test.
 
-  * Winner receives a score, Loser lose a score
+  * The score will be stored in database in server.
 
 
  >_Discussion_
@@ -63,7 +71,7 @@ Jang Jaena(jaena96@naver.com)
 
   * Flash feature help to improve users' historical memorization.
 
-**2. Exam **
+**2. Exam**
 
   * Users will be interested in studying and solving the problem.
     (This gives promotes the study)
