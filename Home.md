@@ -58,8 +58,7 @@ Jang Jaena(jaena96@naver.com)
 
   * You can talk historical issue and problems to all of the users in this room.
 
-
- 2. Ranking_
+2. Ranking_
 
   * We can watch the Ranking of the highest 5 rankers.
 
