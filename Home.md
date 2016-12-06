@@ -33,8 +33,8 @@ Jang Jaena(jaena96@naver.com)
 
  > _Flashing room_
 
-   * In Single Mode, we can memorize historical knowledge by flashing  
-
+   * In Single Mode, we can memorize historical knowledge by flashing   
+  
 
  > _Mock Test room_
 
