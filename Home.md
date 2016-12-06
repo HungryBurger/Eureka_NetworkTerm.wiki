@@ -17,66 +17,64 @@ Jang Jaena(jaena96@naver.com)
 
 ## **Main Goal**
 
-**Study Korean history easy, fun and effective**
+**Study Korean history for students easy, fun and effective**
 
 ***
 
 ## Motivation
 
-**We don't know our history**
+**We don't know and explain our history**
 
 ***
 
 ## Contents
-1. Single Mode
+
+1. Game Mode
 
  > _Flashing room_
 
-   * In Single Mode, we can study by flashing  
+   * In Single Mode, we can memorize historical knowledge by flashing  
 
  > _Mock Test room_
 
-   * Score will be stored in database of server
+   * You can test what you studied to solve simple 20 questions.
 
+ >_Exam_
 
-2. Game Mode
- >_Battle room_
-
-  * Matching Randomly divided class
-
-  * Shows the same data take the exam two people
+  * Shows the same data take the exam random two people
 
   * Winner receives a score, Loser lose a score
 
- > _Ranking_
 
-  * We can watch the Ranking of the highest 5 rankers
+ >_Discussion_
 
- > _Give a Quiz to other user_
+  * You can talk historical issue and problems to all of the users in this room.
 
-  * User make their own quiz
 
-  * Admin check problems
+ 2. Ranking_
 
-  * If it is okay, then upload to database of server
+  * We can watch the Ranking of the highest 5 rankers.
 
 ***
 
 ## Key Feature
+
 **1. Flashing**
 
-  * Flash feature that help to improve the user's memory.
+  * Flash feature help to improve users' historical memorization.
 
-**2. Battle Mode**
+**2. Exam **
 
-  * The user will feel the fun to study for raising the class.
+  * Users will be interested in studying and solving the problem.
     (This gives promotes the study)
 
 ***
 
 ## Required technology
-  * Use a socket programming(Link to each other client)
-  * Use a Multithread(To allow multiple actions)
+
+  * Use a socket programming(Link to each other client and server)
+  * Use a Multithread (To allow multiple actions)
+  * Use Swing library (To see the function intuitively )
 
 ***
 
